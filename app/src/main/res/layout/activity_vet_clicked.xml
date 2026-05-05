@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    style="@style/SCREEN"
+    android:orientation="vertical"
+    tools:context=".vet_clicked">
+
+
+    <androidx.appcompat.widget.Toolbar
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:id="@+id/toolbarvetclicked"
+        android:minHeight="?attr/actionBarSize"
+        android:theme="?attr/actionBarTheme"
+        android:background="@color/salmon"
+        app:navigationIcon="@drawable/baseline_arrow_back_24"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:orientation="horizontal">
+
+        <ImageButton
+            android:id="@+id/videocall"
+            android:layout_width="109dp"
+            android:layout_height="109dp"
+            android:layout_gravity="right"
+            android:backgroundTint="@android:color/transparent"
+            app:srcCompat="@drawable/baseline_video_call_24" />
+
+
+        <de.hdodenhof.circleimageview.CircleImageView
+            android:id="@+id/vetimage"
+            android:layout_width="180dp"
+            android:layout_height="180dp"
+            android:src="@drawable/baseline_person_24"
+            app:civ_border_width="1dp"
+            app:civ_border_color="@color/gray"
+            android:layout_marginTop="10dp" />
+
+        <ImageButton
+            android:id="@+id/call_btn"
+            android:layout_width="109dp"
+            android:layout_height="109dp"
+            android:layout_gravity="right"
+            android:backgroundTint="@android:color/transparent"
+            app:srcCompat="@drawable/baseline_call_24" />
+
+    </LinearLayout>
+
+<TextView
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:id="@+id/vetquote"
+    android:layout_gravity="center"
+    android:textAlignment="center"
+    android:layout_margin="15dp"
+    style="@style/Text"
+    android:textStyle="italic"
+    android:textSize="15dp"/>
+
+<LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="15dp"
+    android:orientation="horizontal">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="28dp"
+        android:layout_marginRight="10dp"
+        style="@style/newtext"
+        android:text="Name:" />
+
+    <TextView
+        android:id="@+id/vetname"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="24dp"
+        android:layout_marginRight="5dp"
+        style="@style/Text"
+        android:text="Name" />
+
+    <TextView
+        android:id="@+id/vetlastname"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="24dp"
+        style="@style/Text"
+        android:text="Name" />
+
+</LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_margin="15dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="28dp"
+            android:layout_marginRight="10dp"
+            style="@style/newtext"
+            android:text="Phone:" />
+
+        <TextView
+        android:id="@+id/vetno"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="24sp"
+        style="@style/Text"
+        android:text="@string/PhoneNo" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_margin="15dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="28sp"
+            android:layout_marginRight="10dp"
+            style="@style/newtext"
+            android:text="E-mail:" />
+
+        <TextView
+            android:id="@+id/vetmail"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="24dp"
+            style="@style/Text"
+            android:text="E-mail" />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_margin="15dp">
+
+
+        <TextView
+            android:id="@+id/vetlocation"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="28dp"
+            style="@style/Text" />
+
+    </LinearLayout>
+
+
+    <Button
+        android:id="@+id/button2"
+        android:layout_width="152dp"
+        android:layout_height="60dp"
+        android:layout_margin="15dp"
+        android:layout_gravity="center"
+        style="@style/BUTTON"
+        android:backgroundTint="@color/teal"
+        android:text="Send Message" />
+
+
+
+
+</LinearLayout>

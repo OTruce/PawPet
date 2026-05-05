@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    style="@style/SCREEN"
+    android:orientation="vertical"
+    tools:context=".chatvetmain">
+
+    <androidx.appcompat.widget.Toolbar
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/toolbarchat"
+        android:background="@color/teal"
+        android:minHeight="?attr/actionBarSize"
+        android:theme="?attr/actionBarTheme"
+        app:titleTextColor="@color/black"
+        app:title="PawChat"
+        app:navigationIcon="@drawable/baseline_arrow_back_24"/>
+
+
+
+    <com.google.android.material.tabs.TabLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/include"
+        app:tabTextColor="@color/soft_white"
+        app:tabSelectedTextColor="@color/black"
+        app:tabIndicatorColor="@color/black"
+        android:backgroundTint="@color/teal"
+        app:tabIndicatorHeight="3dp">
+
+        <com.google.android.material.tabs.TabItem
+            android:id="@+id/chatstab"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Chats">
+
+
+        </com.google.android.material.tabs.TabItem>
+
+       <!-- <com.google.android.material.tabs.TabItem
+            android:id="@+id/callstab"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Calls">
+
+
+        </com.google.android.material.tabs.TabItem>
+-->
+    </com.google.android.material.tabs.TabLayout>
+
+    <androidx.viewpager.widget.ViewPager
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:id="@+id/fragmentcontainer">
+
+
+
+    </androidx.viewpager.widget.ViewPager>
+
+
+
+
+</LinearLayout>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/profilevet"
+        android:title="Profile"
+        android:checked="false"
+        android:icon="@drawable/baseline_person_24"/>
+
+    <item
+        android:id="@+id/placeholder"
+        android:title=""
+        android:visible="true"/>
+
+    <item
+        android:id="@+id/chats"
+        android:title="Chats"
+        android:icon="@drawable/baseline_message_24"
+        android:visible="true"/>
+
+
+    <item
+        android:id="@+id/invisible"
+        android:title=""
+        android:visible="false"/>
+
+
+</menu>

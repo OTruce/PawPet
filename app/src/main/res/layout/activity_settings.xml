@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AbsoluteLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    style="@style/SCREEN"
+    tools:context=".Settings">
+
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_x="0dp"
+        android:layout_y="1dp"
+        app:title="Settings"
+        android:background="@android:color/transparent"
+        app:navigationIcon="@drawable/baseline_arrow_back_24"
+        style="@style/Text"
+        android:minHeight="?attr/actionBarSize"
+        android:theme="?attr/actionBarTheme" />
+
+    <Button
+        android:id="@+id/language"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_x="0dp"
+        android:layout_y="70dp"
+        android:onClick="onClick"
+        android:background="@drawable/button_custom"
+        android:drawableRight="@drawable/baseline_chevron_right_24"
+        android:gravity="left"
+        android:paddingTop="18dp"
+        android:text="Language"
+        style="@style/Text"
+        android:textSize="17dp" />
+
+    <Button
+        android:id="@+id/theme"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_x="0dp"
+        android:layout_y="140dp"
+        android:background="@drawable/button_custom"
+        android:drawableRight="@drawable/baseline_chevron_right_24"
+        android:gravity="left"
+        android:paddingTop="18dp"
+        android:onClick="onClick"
+        android:text="Theme"
+        style="@style/Text"
+        android:textSize="17dp" />
+
+    <Switch
+        android:id="@+id/switch1"
+        android:layout_width="match_parent"
+        android:layout_height="41dp"
+        android:layout_x="0dp"
+        android:layout_y="210dp"
+        android:text="Daily Tips"
+        style="@style/Text"
+        android:paddingLeft="23.5dp"
+        android:paddingRight="19dp"
+        android:textSize="17dp"
+        android:textStyle="bold" />
+
+
+</AbsoluteLayout>

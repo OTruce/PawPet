@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="200dp"
+    android:orientation="vertical"
+    android:background="@color/teal"
+    android:padding="15dp"
+    android:gravity="top">
+
+    <de.hdodenhof.circleimageview.CircleImageView
+        android:id="@+id/vetlogo"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:src="@drawable/pawvetlogo"
+        app:civ_border_width="1dp"
+        android:layout_gravity="right"
+        app:civ_border_color="@color/gray"
+        android:layout_marginTop="10dp" />
+
+
+</LinearLayout>

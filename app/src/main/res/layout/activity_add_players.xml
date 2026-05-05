@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="@drawable/gameback"
+    tools:context=".AddPlayers">
+
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Doggo \n TicTacToe"
+        android:textAlignment="center"
+        android:textColor="@color/red"
+        android:textAllCaps="true"
+        android:textStyle="italic"
+        android:layout_above="@+id/card"
+        android:layout_margin="25dp"
+        android:textSize="54dp" />
+
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/card"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="30dp"
+        app:cardCornerRadius="30dp"
+        app:cardElevation="20dp">
+        
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_gravity="center_horizontal"
+            android:padding="24dp"
+            android:background="@drawable/yellow_border">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Enter \n Player Names"
+                android:textAlignment="center"
+                android:textSize="36dp"
+                android:textStyle="bold"
+                android:textColor="@color/cadmium_orange"/>
+
+            <EditText
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:id="@+id/playerone"
+                android:background="@drawable/yellow_border"
+                android:layout_marginTop="40dp"
+                android:padding="8dp"
+                android:maxLines="1"
+                android:textStyle="italic"
+                android:hint="Enter Player One"
+                style="@style/TEXTHOME"
+                android:drawableLeft="@drawable/dogsvg"
+                android:drawablePadding="8dp"
+                />
+
+            <EditText
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:id="@+id/playertwo"
+                android:background="@drawable/yellow_border"
+                android:layout_marginTop="40dp"
+                android:padding="8dp"
+                android:maxLines="1"
+                android:textStyle="italic"
+                style="@style/TEXTHOME"
+                android:hint="Enter Player Two"
+                android:drawableLeft="@drawable/catsvg"
+                android:drawablePadding="8dp"
+                />
+            
+            <Button
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:id="@+id/startgame"
+                android:layout_marginTop="30dp"
+                android:text="Start Game"
+                android:textColor="@color/soft_white"
+                android:backgroundTint="@color/cadmium_orange"
+                android:textSize="20dp"/>
+
+
+
+
+        </LinearLayout>
+        
+    </androidx.cardview.widget.CardView>
+
+</RelativeLayout>

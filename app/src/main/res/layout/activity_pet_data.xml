@@ -1,0 +1,722 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".PetData">
+
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:src="@drawable/pawpet_new2"
+        android:alpha="0.18"
+        android:scaleType="centerCrop" />
+<ScrollView
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="PawPet"
+            android:textColor="@color/black"
+            android:textSize="40dp"
+            android:layout_margin="10dp"
+            android:gravity="center" />
+        <!--
+              <TextView
+                  android:layout_width="match_parent"
+                  android:layout_height="wrap_content"
+                  android:text="Pet Owner Details"
+                  android:textColor="@color/black"
+                  android:textSize="30dp"
+                  android:layout_margin="15dp"
+            android:gravity="left" />
+
+
+              <LinearLayout
+                  android:layout_width="match_parent"
+                  android:layout_height="match_parent"
+                  android:orientation="horizontal">
+
+                  <ImageView
+                      android:id="@+id/imagepetowner"
+                      android:layout_width="143dp"
+                      android:layout_height="121dp"
+                      app:srcCompat="@drawable/profile" />
+
+                  <LinearLayout
+                      android:layout_width="match_parent"
+                      android:layout_height="122dp"
+                      android:orientation="vertical">
+
+                      <LinearLayout
+                          android:layout_width="match_parent"
+                          android:layout_height="wrap_content"
+                          android:layout_margin="8dp"
+                          android:orientation="horizontal">
+
+                          <TextView
+                              android:layout_width="100dp"
+                              android:layout_height="match_parent"
+                              android:text="Name"
+                              android:textSize="25dp"
+                              android:textColor="@color/black"
+                              />
+
+                          <TextView
+                              android:id="@+id/names"
+                              android:layout_width="match_parent"
+                              android:layout_height="match_parent"
+                              android:text="User's name"
+                              android:textSize="25dp"
+                              android:textColor="@color/black"
+                              />
+
+                      </LinearLayout>
+
+                      <LinearLayout
+                          android:layout_width="match_parent"
+                          android:layout_height="wrap_content"
+                          android:layout_margin="8dp"
+                          android:orientation="horizontal">
+
+                          <TextView
+                              android:layout_width="100dp"
+                              android:layout_height="match_parent"
+                              android:text="Phone Number"
+                              android:textSize="25dp"
+                              android:textColor="@color/black"
+                              />
+
+                          <TextView
+                              android:id="@+id/number"
+                              android:layout_width="match_parent"
+                              android:layout_height="match_parent"
+                              android:text="Number"
+                              android:textSize="25dp"
+                              android:textColor="@color/black"
+                              />
+
+                      </LinearLayout>
+
+                  </LinearLayout>
+
+
+              </LinearLayout>
+              -->
+
+        <TextView
+            android:layout_width="150dp"
+            android:layout_height="wrap_content"
+            android:text="Pet Details"
+            android:layout_marginTop="15dp"
+            android:textSize="30dp"
+            android:layout_margin="15dp"
+            android:gravity="left"
+            android:textColor="@color/black"
+            />
+
+        <ImageView
+            android:id="@+id/imagepet"
+            android:layout_width="245dp"
+            android:layout_height="177dp"
+            app:srcCompat="@drawable/pet_icon"
+            android:layout_gravity="center"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="8dp"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="150dp"
+                android:layout_height="match_parent"
+                android:text="Pet Name"
+                android:textSize="25dp"
+                android:textColor="@color/black"
+                />
+
+            <TextView
+                android:id="@+id/pet"
+                android:layout_width="150dp"
+                android:layout_height="match_parent"
+                android:text="petname"
+                android:textSize="25dp"
+                android:textColor="@color/black"
+                />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="8dp"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="150dp"
+                android:layout_height="match_parent"
+                android:text="Age"
+                android:textSize="25dp"
+                android:textColor="@color/black"
+                />
+
+            <TextView
+                android:id="@+id/age"
+                android:layout_width="150dp"
+                android:layout_height="match_parent"
+                android:text="age"
+                android:textSize="25dp"
+                android:textColor="@color/black"
+                />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="8dp"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="150dp"
+                android:layout_height="match_parent"
+                android:text="Species"
+                android:textSize="25dp"
+                android:textColor="@color/black"
+                />
+
+            <TextView
+                android:id="@+id/species"
+                android:layout_width="150dp"
+                android:layout_height="match_parent"
+                android:text="dog"
+                android:textSize="25dp"
+                android:textColor="@color/black"
+                />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="8dp"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="150dp"
+                android:layout_height="match_parent"
+                android:text="Breed"
+                android:textSize="25dp"
+                android:textColor="@color/black"
+                />
+
+            <TextView
+                android:id="@+id/breed"
+                android:layout_width="150dp"
+                android:layout_height="match_parent"
+                android:text="breed"
+                android:textSize="25dp"
+                android:textColor="@color/black"
+                />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="8dp"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="150dp"
+                android:layout_height="match_parent"
+                android:text="Gender"
+                android:textSize="25dp"
+                android:textColor="@color/black"
+                />
+
+            <TextView
+                android:id="@+id/gender"
+                android:layout_width="150dp"
+                android:layout_height="match_parent"
+                android:text="gender"
+                android:textSize="25dp"
+                android:textColor="@color/black"
+                />
+
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="150dp"
+            android:layout_height="match_parent"
+            android:text="De-Worming"
+            android:layout_margin="10dp"
+            android:textSize="25dp"
+            android:textColor="@color/black"
+            />
+
+        <TableLayout
+            android:id="@+id/dewormingtable"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/soft_white"
+            android:layout_margin="5dp">
+
+            <TableRow
+                android:background="#96c896">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:text="Date Administered"
+                    android:padding="10dp"
+                    android:layout_weight="4"
+                    android:gravity="center_horizontal"
+                    android:textColor="@color/white"
+                    android:textSize="20dp"/>
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:text="Medication Name"
+                    android:padding="10dp"
+                    android:layout_weight="4"
+                    android:gravity="center_horizontal"
+                    android:textColor="@color/white"
+                    android:textSize="20dp"/>
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:text="Next Due Date"
+                    android:padding="10dp"
+                    android:layout_weight="4"
+                    android:gravity="center_horizontal"
+                    android:textColor="@color/white"
+                    android:textSize="20dp"/>
+
+
+            </TableRow>
+
+            <TableRow
+                android:id="@+id/emptyrow"
+                android:layout_width="match_parent"
+                android:visibility="visible">
+
+                <EditText
+                    android:id="@+id/dateadmin"
+                    android:layout_width="141dp"
+                    android:layout_height="wrap_content"
+                    android:clickable="true"
+                    android:focusable="false"
+                    android:textColor="@color/black"
+                    android:textSize="20sp" />
+
+                <EditText
+                    android:id="@+id/medname"
+                    android:layout_width="142dp"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_horizontal"
+                    android:inputType="text"
+                    android:padding="10dp"
+                    android:textColor="@color/black"
+                    android:textSize="24dp" />
+
+                <EditText
+                    android:id="@+id/nextdate"
+                    android:layout_width="137dp"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_horizontal"
+                    android:inputType="date"
+                    android:padding="10dp"
+                    android:textColor="@color/black"
+                    android:textSize="24dp" />
+
+            </TableRow>
+
+
+        </TableLayout>
+
+        <TextView
+            android:layout_width="150dp"
+            android:layout_height="match_parent"
+            android:text="Vaccines"
+            android:textSize="25dp"
+            android:layout_margin="10dp"
+            android:textColor="@color/black"
+            />
+
+        <TableLayout
+            android:id="@+id/rabiestable"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/soft_white"
+            android:layout_margin="5dp">
+
+            <TableRow
+                android:background="#96c896">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:text="Date Administered"
+                    android:padding="10dp"
+                    android:layout_weight="4"
+                    android:gravity="center_horizontal"
+                    android:textColor="@color/white"
+                    android:textSize="20dp"/>
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:text="Rabies"
+                    android:padding="10dp"
+                    android:layout_weight="4"
+                    android:gravity="center_horizontal"
+                    android:textColor="@color/white"
+                    android:textSize="20dp"/>
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:text="Next Due Date"
+                    android:padding="10dp"
+                    android:layout_weight="4"
+                    android:gravity="center_horizontal"
+                    android:textColor="@color/white"
+                    android:textSize="20dp"/>
+
+
+            </TableRow>
+
+            <TableRow
+                android:id="@+id/emptyrowrab"
+                android:layout_width="match_parent"
+                android:visibility="visible">
+
+                <EditText
+                    android:id="@+id/dateadminrab"
+                    android:layout_width="141dp"
+                    android:layout_height="wrap_content"
+                    android:clickable="true"
+                    android:focusable="false"
+                    android:textColor="@color/black"
+                    android:textSize="20sp" />
+
+                <EditText
+                    android:id="@+id/mednamerab"
+                    android:layout_width="142dp"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_horizontal"
+                    android:inputType="text"
+                    android:padding="10dp"
+                    android:textColor="@color/black"
+                    android:textSize="24dp" />
+
+                <EditText
+                    android:id="@+id/nextdaterab"
+                    android:layout_width="137dp"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_horizontal"
+                    android:inputType="date"
+                    android:padding="10dp"
+                    android:textColor="@color/black"
+                    android:textSize="24dp" />
+
+            </TableRow>
+
+
+        </TableLayout>
+
+
+        <TableLayout
+            android:id="@+id/dhlptable"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/soft_white"
+            android:layout_margin="5dp">
+
+            <TableRow
+                android:background="#96c896">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:text="Date Administered"
+                    android:padding="10dp"
+                    android:layout_weight="4"
+                    android:gravity="center_horizontal"
+                    android:textColor="@color/white"
+                    android:textSize="20dp"/>
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:text="DHLP"
+                    android:padding="10dp"
+                    android:layout_weight="4"
+                    android:gravity="center_horizontal"
+                    android:textColor="@color/white"
+                    android:textSize="20dp"/>
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:text="Next Due Date"
+                    android:padding="10dp"
+                    android:layout_weight="4"
+                    android:gravity="center_horizontal"
+                    android:textColor="@color/white"
+                    android:textSize="20dp"/>
+
+
+            </TableRow>
+
+            <TableRow
+                android:id="@+id/emptyrowdhlp"
+                android:layout_width="match_parent"
+                android:visibility="visible">
+
+                <EditText
+                    android:id="@+id/dateadmindhlp"
+                    android:layout_width="141dp"
+                    android:layout_height="wrap_content"
+                    android:clickable="true"
+                    android:focusable="false"
+                    android:textColor="@color/black"
+                    android:textSize="20sp" />
+
+                <EditText
+                    android:id="@+id/mednamedhlp"
+                    android:layout_width="142dp"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_horizontal"
+                    android:inputType="text"
+                    android:padding="10dp"
+                    android:textColor="@color/black"
+                    android:textSize="24dp" />
+
+                <EditText
+                    android:id="@+id/nextdatedhlp"
+                    android:layout_width="137dp"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_horizontal"
+                    android:inputType="date"
+                    android:padding="10dp"
+                    android:textColor="@color/black"
+                    android:textSize="24dp" />
+
+            </TableRow>
+
+
+        </TableLayout>
+
+        <TableLayout
+            android:id="@+id/parvotable"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/soft_white"
+            android:layout_margin="5dp">
+
+            <TableRow
+                android:background="#96c896">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:text="Date Administered"
+                    android:padding="10dp"
+                    android:layout_weight="4"
+                    android:gravity="center_horizontal"
+                    android:textColor="@color/white"
+                    android:textSize="20dp"/>
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:text="Parvo"
+                    android:padding="10dp"
+                    android:layout_weight="4"
+                    android:gravity="center_horizontal"
+                    android:textColor="@color/white"
+                    android:textSize="20dp"/>
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:text="Next Due Date"
+                    android:padding="10dp"
+                    android:layout_weight="4"
+                    android:gravity="center_horizontal"
+                    android:textColor="@color/white"
+                    android:textSize="20dp"/>
+
+
+            </TableRow>
+
+            <TableRow
+                android:id="@+id/emptyrowpar"
+                android:layout_width="match_parent"
+                android:visibility="visible">
+
+                <EditText
+                    android:id="@+id/dateadminpar"
+                    android:layout_width="141dp"
+                    android:layout_height="wrap_content"
+                    android:clickable="true"
+                    android:focusable="false"
+                    android:textColor="@color/black"
+                    android:textSize="20sp" />
+
+                <EditText
+                    android:id="@+id/mednamepar"
+                    android:layout_width="142dp"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_horizontal"
+                    android:inputType="text"
+                    android:padding="10dp"
+                    android:textColor="@color/black"
+                    android:textSize="24dp" />
+
+                <EditText
+                    android:id="@+id/nextdatepar"
+                    android:layout_width="137dp"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_horizontal"
+                    android:inputType="date"
+                    android:padding="10dp"
+                    android:textColor="@color/black"
+                    android:textSize="24dp" />
+
+            </TableRow>
+
+
+        </TableLayout>
+
+        <TextView
+            android:layout_width="150dp"
+            android:layout_height="match_parent"
+            android:text="Other Medication"
+            android:textSize="25dp"
+            android:layout_margin="10dp"
+            android:textColor="@color/black"
+            />
+
+        <TableLayout
+            android:id="@+id/otherstable"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/soft_white"
+            android:layout_margin="5dp">
+
+            <TableRow
+                android:background="#96c896">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:text="Date Administered"
+                    android:padding="10dp"
+                    android:layout_weight="4"
+                    android:gravity="center_horizontal"
+                    android:textColor="@color/white"
+                    android:textSize="20dp"/>
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:text="Medication Name"
+                    android:padding="10dp"
+                    android:layout_weight="4"
+                    android:gravity="center_horizontal"
+                    android:textColor="@color/white"
+                    android:textSize="20dp"/>
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:text="Next Due Date"
+                    android:padding="10dp"
+                    android:layout_weight="4"
+                    android:gravity="center_horizontal"
+                    android:textColor="@color/white"
+                    android:textSize="20dp"/>
+
+
+            </TableRow>
+
+            <TableRow
+                android:id="@+id/emptyrowother"
+                android:layout_width="match_parent"
+                android:visibility="visible">
+
+                <EditText
+                    android:id="@+id/dateadminother"
+                    android:layout_width="141dp"
+                    android:layout_height="wrap_content"
+                    android:clickable="true"
+                    android:focusable="false"
+                    android:textColor="@color/black"
+                    android:textSize="20sp" />
+
+                <EditText
+                    android:id="@+id/mednameother"
+                    android:layout_width="142dp"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_horizontal"
+                    android:inputType="text"
+                    android:padding="10dp"
+                    android:textColor="@color/black"
+                    android:textSize="24dp" />
+
+                <EditText
+                    android:id="@+id/nextdateother"
+                    android:layout_width="137dp"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_horizontal"
+                    android:inputType="date"
+                    android:padding="10dp"
+                    android:textColor="@color/black"
+                    android:textSize="24dp" />
+
+            </TableRow>
+
+
+        </TableLayout>
+
+
+        <Button
+            android:id="@+id/finaldownload"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Download"
+            android:layout_gravity="center"
+            android:layout_margin="15dp"
+            android:backgroundTint="@color/cadmium_orange"
+            android:textColor="@color/soft_white"
+            android:textSize="20dp"/>
+
+    </LinearLayout>
+
+</ScrollView>
+
+
+
+</FrameLayout>
+
+
+
+
+
+
+

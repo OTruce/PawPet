@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">PawPet</string>
+    <string name="Username">Username<font color='#FF0000'>*</font> </string>
+    <string name="Email">Email<font color='#FF0000'>*</font> </string>
+    <string name="Pass">Password<font color='#FF0000'>*</font></string>
+    <string name="Birthday">Date of Birth<font color='#FF0000'>*</font></string>
+    <string name="F.Name">FirstName<font color='#FF0000'>*</font></string>
+    <string name="L.Name">LastName<font color='#FF0000'>*</font></string>
+    <string name="PhoneNo">Phone Number<font color='#FF0000'>*</font></string>
+    <string name="KVBNO">KVB Number<font color='#FF0000'>*</font></string>
+    <string name="Motto">Quote / Motto</string>
+    <string name="Gender">Gender<font color='#FF0000'>*</font></string>
+    <string name="petname">Pet Name<font color='#FF0000'>*</font></string>
+    <string name="Age">Pet Birthday<font color='#FF0000'>*</font></string>
+    <string name="Type">Species<font color='#FF0000'>*</font></string>
+    <string name="Breed">Breed</string>
+    <string name="Note">SideNote(e.g "Is Restless, Is Aggressive")</string>
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+
+    <string-array name="pet_types">
+        <item>Species <font color='#FF0000'>*</font> </item>
+        <item>Dog</item>
+        <item>Cat</item>
+    </string-array>
+
+
+    <string-array name="Gender_options">
+        <item>Gender <font color='#FF0000'>*</font> </item>
+        <item>Male</item>
+        <item>Female</item>
+    </string-array>
+</resources>

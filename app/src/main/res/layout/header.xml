@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="200dp"
+    android:orientation="vertical"
+    android:background="@color/salmon"
+    android:padding="15dp"
+    android:gravity="top">
+
+  <!--  <ImageView
+        android:id="@+id/imageView2"
+        android:layout_width="89dp"
+        android:layout_height="87dp"
+        android:layout_gravity="right"
+        app:srcCompat="@drawable/pawpet_new2" /> -->
+
+    <de.hdodenhof.circleimageview.CircleImageView
+        android:id="@+id/ownerlogo"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:src="@drawable/pawpet_new2"
+        app:civ_border_width="1dp"
+        android:layout_gravity="right"
+        app:civ_border_color="@color/gray"
+        android:layout_marginTop="10dp" />
+
+</LinearLayout>

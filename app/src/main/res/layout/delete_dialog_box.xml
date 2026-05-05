@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="368dp"
+    android:layout_height="235dp"
+    android:layout_marginLeft="20dp"
+    android:layout_marginTop="30dp"
+    android:layout_marginRight="20dp"
+    android:background="@drawable/dialog_box"
+    android:backgroundTint="@color/transparent"
+    android:backgroundTintMode="multiply"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="8dp">
+
+        <ImageView
+            android:id="@+id/imageViewdelete"
+            android:layout_width="84dp"
+            android:layout_height="70dp"
+            android:layout_weight="2"
+            app:srcCompat="@drawable/baseline_delete_24" />
+
+        <TextView
+            android:id="@+id/textViewdelete"
+            android:layout_width="159dp"
+            android:layout_height="wrap_content"
+            android:text="Confirm Delete"
+            android:layout_gravity="center"
+            android:textColor="@color/black"
+            android:textSize="27dp"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_horizontal"
+        android:paddingTop="15dp">
+
+
+        <Button
+            android:id="@+id/yes_btn"
+            android:layout_width="120dp"
+            android:layout_height="wrap_content"
+            android:backgroundTint="@color/cadmium_orange"
+            android:textSize="21dp"
+            android:layout_marginRight="15dp"
+            android:textColor="@color/soft_white"
+            android:text="Yes" />
+
+        <Button
+            android:id="@+id/no_btn"
+            android:layout_width="117dp"
+            android:layout_height="wrap_content"
+            android:backgroundTint="@color/cadmium_orange"
+            android:textColor="@color/soft_white"
+            android:textSize="21dp"
+            android:text="No" />
+
+    </LinearLayout>
+
+
+
+
+
+
+
+</LinearLayout>

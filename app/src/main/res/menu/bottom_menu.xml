@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/chatbtm"
+        android:title="Chat"
+        android:checked="false"
+        android:icon="@drawable/baseline_message_24"/>
+
+    <item
+        android:id="@+id/placeholder"
+        android:title=""
+        android:visible="true"/>
+
+    <item
+        android:id="@+id/vetbtm"
+        android:title="Veterinary Services"
+        android:checked="false"
+        android:icon="@drawable/baseline_medical_services_24"/>
+
+    <item
+        android:id="@+id/invisible"
+        android:title=""
+        android:visible="false"/>
+
+
+
+
+
+</menu>

@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/chat"
+    style="@style/CHAT_VET"
+    tools:context=".openchatVET">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/lay1"
+        android:orientation="vertical">
+
+        <androidx.appcompat.widget.Toolbar
+            android:layout_width="match_parent"
+            android:layout_height="53dp"
+            android:id="@+id/toolbarchatopened"
+            android:background="@color/teal"
+            app:navigationIcon="@drawable/baseline_arrow_back_24">
+
+
+            <de.hdodenhof.circleimageview.CircleImageView
+                android:id="@+id/userpicchat"
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                app:civ_border_width="1dp"
+                android:src="@drawable/profile"
+                android:layout_marginRight="10dp"
+                app:civ_border_color="@color/gray"
+                android:layout_marginTop="1dp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:id="@+id/namechat"
+                android:textColor="@color/black"
+                android:text="NameOne"
+                android:textSize="20sp"
+                android:layout_marginRight="5dp"
+                android:textStyle="bold"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:id="@+id/namechattwo"
+                android:textColor="@color/black"
+                android:text="NameTwo"
+                android:textSize="20sp"
+                android:textStyle="bold"/>
+
+        </androidx.appcompat.widget.Toolbar>
+
+    </RelativeLayout>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recycler"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_above="@+id/lay2"
+        android:layout_below="@+id/lay1"/>
+
+
+
+
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/lay2"
+        android:layout_alignParentBottom="true"
+        android:background="@color/soft_white"
+        android:orientation="horizontal">
+
+        <EditText
+            android:id="@+id/message"
+            android:layout_width="200dp"
+            android:layout_height="wrap_content"
+            android:layout_alignParentStart="true"
+            android:layout_centerVertical="true"
+            android:layout_marginStart="8dp"
+            android:layout_marginTop="10dp"
+            android:layout_marginEnd="20dp"
+            android:layout_marginBottom="10dp"
+            android:layout_toStartOf="@+id/send"
+            android:background="@drawable/rounded_corners_vet"
+            android:elevation="4dp"
+            android:hint="Message"
+            android:padding="10dp"
+            android:textColorHint="@color/gray"
+            android:textColor="@color/black"/>
+
+        <ImageButton
+            android:id="@+id/send"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentEnd="true"
+            android:layout_centerInParent="true"
+            android:layout_marginStart="5dp"
+            android:backgroundTint="@android:color/transparent"
+            android:padding="5dp"
+            android:src="@drawable/baseline_send_24" />
+
+    </RelativeLayout>
+
+
+
+</RelativeLayout>

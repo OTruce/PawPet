@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+
+    <group android:checkableBehavior="single">
+        <item
+            android:title="Menu">
+            <menu>
+                <item
+                    android:id="@+id/prof"
+                    android:title="Profile"
+                    android:icon="@drawable/baseline_person_24"/>
+                <item
+                    android:id="@+id/vets"
+                    android:title="Veterinary Services"
+                    android:icon="@drawable/baseline_medical_services_24"/>
+                <item
+                    android:id="@+id/chat"
+                    android:title="Chats"
+                    android:icon="@drawable/baseline_message_24"/>
+                <item
+                    android:id="@+id/games"
+                    android:title="Games"
+                    android:icon="@drawable/baseline_gamepad_24"/>
+                <item
+                    android:id="@+id/logout"
+                    android:title="Log Out"
+                    android:icon="@drawable/baseline_logout_24"/>
+                <item
+                    android:id="@+id/delete"
+                    android:title="Delete Account"
+                    android:icon="@drawable/baseline_delete_24"/>
+            </menu>
+
+            </item>
+
+    </group>
+
+
+
+</menu>

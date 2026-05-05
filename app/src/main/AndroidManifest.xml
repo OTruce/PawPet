@@ -1,0 +1,201 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.VIBRATE" />
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" />
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission
+        android:name="android.permission.READ_EXTERNAL_STORAGE"
+        android:maxSdkVersion="32" />
+    <uses-permission
+        android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+        android:maxSdkVersion="32" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.PawPet"
+        tools:targetApi="31">
+        <activity
+            android:name=".CatFluActivity"
+            android:exported="false" />
+        <activity
+            android:name=".catVaccines"
+            android:exported="false" />
+        <activity
+            android:name=".chatvetmain"
+            android:exported="false" />
+        <activity
+            android:name=".openchatVET"
+            android:exported="false" />
+        <activity
+            android:name=".Vetprofile"
+            android:exported="false" />
+        <activity
+            android:name=".Vetprofilepic"
+            android:exported="false" />
+        <activity
+            android:name=".Createacc_Vet"
+            android:exported="false" />
+        <activity
+            android:name=".Homepage_vet"
+            android:exported="false" />
+        <activity
+            android:name=".Forgotpassvet"
+            android:exported="false" />
+        <activity
+            android:name=".loginvet"
+            android:exported="false" />
+        <activity
+            android:name=".Roles"
+            android:exported="false" />
+        <activity
+            android:name=".ResultDialog"
+            android:exported="false" />
+        <activity
+            android:name=".AddPlayers"
+            android:exported="false" />
+        <activity
+            android:name=".Game"
+            android:exported="false" />
+        <activity
+            android:name=".PetData"
+            android:exported="false" />
+        <activity
+            android:name=".Parvo"
+            android:exported="false" />
+        <activity
+            android:name=".DHLP"
+            android:exported="false" />
+        <activity
+            android:name=".Rabies"
+            android:exported="false" />
+        <activity
+            android:name=".MainActivity2"
+            android:exported="false" />
+        <activity
+            android:name=".vet_clicked"
+            android:exported="false" />
+        <activity
+            android:name=".vetsidentified"
+            android:exported="false" />
+        <activity
+            android:name=".Opened_chat"
+            android:exported="false" />
+        <activity
+            android:name=".Other_medication"
+            android:exported="false" />
+        <activity
+            android:name=".Deworming"
+            android:exported="false" />
+        <activity
+            android:name=".Vaccines"
+            android:exported="false" />
+        <activity
+            android:name=".Edit_pet_acc"
+            android:exported="false" />
+        <activity
+            android:name=".Add_pet"
+            android:exported="false" />
+        <activity
+            android:name=".pet_profile"
+            android:exported="false" />
+        <activity
+            android:name=".Language"
+            android:exported="false" />
+        <activity
+            android:name=".Theme"
+            android:exported="false" />
+        <activity
+            android:name=".Password_recovery"
+            android:exported="false" />
+        <activity
+            android:name=".Chats"
+            android:exported="false" />
+        <activity
+            android:name=".Vet_services"
+            android:exported="false" />
+        <activity
+            android:name=".Pet_owner_profile"
+            android:exported="false" />
+        <activity
+            android:name=".Settings"
+            android:exported="false" />
+        <activity
+            android:name=".Home_page"
+            android:exported="false" />
+        <activity
+            android:name=".CreateAcc"
+            android:exported="false" />
+        <activity
+            android:name=".Log_In_pg"
+            android:exported="false" />
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <service
+            android:name=".MyFirebaseMessagingService"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="com.google.firebase.MESSAGING_EVENT" />
+            </intent-filter>
+        </service>
+
+        <receiver
+            android:name=".Networkbroadcastreceiver"
+            android:enabled="true"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="android.net.conn.CONNECTIVITY_CHANGE" />
+            </intent-filter>
+        </receiver>
+
+        <receiver
+            android:name=".NotificationReceiver"
+            android:enabled="true"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+                <action android:name="android.intent.action.LOCKED_BOOT_COMPLETED" />
+            </intent-filter>
+        </receiver>
+
+        <receiver
+            android:name=".BirthdayReceiver"
+            android:enabled="true"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+                <action android:name="android.intent.action.LOCKED_BOOT_COMPLETED" />
+            </intent-filter>
+        </receiver>
+
+        <receiver
+            android:name=".Chatreceiver"
+            android:enabled="true"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+                <action android:name="android.intent.action.LOCKED_BOOT_COMPLETED" />
+            </intent-filter>
+        </receiver>
+    </application>
+
+</manifest>

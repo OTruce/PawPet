@@ -1,0 +1,231 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/salmon"
+    tools:context=".Game">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:layout_above="@id/container"
+        android:orientation="horizontal"
+        android:layout_alignParentTop="true">
+        
+        <LinearLayout
+            android:layout_width="120dp"
+            android:layout_height="wrap_content"
+            android:id="@+id/playeronelayout"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:background="@drawable/boxcolor">
+            
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:text="Player One"
+                android:id="@+id/playeronename"
+                android:textSize="20dp"
+                android:gravity="center"
+                android:textStyle="bold"
+                android:textColor="@color/black"
+                android:maxLines="1"/>
+
+            <ImageView
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:src="@drawable/doghead"
+                android:layout_marginTop="20dp"
+                android:layout_marginBottom="20dp"
+                android:layout_gravity="center"/>
+
+
+            
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="120dp"
+            android:layout_height="wrap_content"
+            android:id="@+id/playertwolayout"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:layout_marginStart="10dp"
+            android:background="@drawable/boxcolor">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:text="Player Two"
+                android:id="@+id/playertwoname"
+                android:textSize="20dp"
+                android:gravity="center"
+                android:textStyle="bold"
+                android:textColor="@color/black"
+                android:maxLines="1"/>
+
+            <ImageView
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:src="@drawable/cathead"
+                android:layout_marginTop="20dp"
+                android:layout_marginBottom="20dp"
+                android:layout_gravity="center"/>
+
+
+
+        </LinearLayout>
+
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/container"
+        android:layout_alignParentBottom="true"
+        android:layout_marginStart="10dp"
+        android:layout_marginEnd="10dp"
+        android:layout_marginBottom="50dp"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:weightSum="3">
+
+            <ImageView
+                android:layout_width="0dp"
+                android:layout_height="115dp"
+                android:id="@+id/image1"
+                android:layout_weight="1"
+                android:background="@drawable/boxcolor"
+                android:layout_marginTop="10dp"
+                android:adjustViewBounds="true"
+                android:layout_marginEnd="5dp"
+                android:layout_marginBottom="10dp"
+                android:padding="20dp"/>
+
+            <ImageView
+                android:layout_width="0dp"
+                android:layout_height="115dp"
+                android:id="@+id/image2"
+                android:layout_weight="1"
+                android:background="@drawable/boxcolor"
+                android:layout_marginTop="10dp"
+                android:layout_marginEnd="5dp"
+                android:adjustViewBounds="true"
+                android:layout_marginBottom="10dp"
+                android:padding="20dp"/>
+
+            <ImageView
+                android:layout_width="0dp"
+                android:layout_height="115dp"
+                android:id="@+id/image3"
+                android:layout_weight="1"
+                android:background="@drawable/boxcolor"
+                android:layout_marginTop="10dp"
+                android:layout_marginEnd="5dp"
+                android:adjustViewBounds="true"
+                android:layout_marginBottom="10dp"
+                android:padding="20dp"/>
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:weightSum="3">
+
+            <ImageView
+                android:layout_width="0dp"
+                android:layout_height="115dp"
+                android:id="@+id/image4"
+                android:layout_weight="1"
+                android:background="@drawable/boxcolor"
+                android:layout_marginTop="10dp"
+                android:layout_marginEnd="5dp"
+                android:layout_marginBottom="10dp"
+                android:adjustViewBounds="true"
+                android:padding="20dp"/>
+
+            <ImageView
+                android:layout_width="0dp"
+                android:layout_height="115dp"
+                android:id="@+id/image5"
+                android:layout_weight="1"
+                android:background="@drawable/boxcolor"
+                android:layout_marginTop="10dp"
+                android:adjustViewBounds="true"
+                android:layout_marginEnd="5dp"
+                android:layout_marginBottom="10dp"
+                android:padding="20dp"/>
+
+            <ImageView
+                android:layout_width="0dp"
+                android:layout_height="115dp"
+                android:id="@+id/image6"
+                android:layout_weight="1"
+                android:background="@drawable/boxcolor"
+                android:layout_marginTop="10dp"
+                android:layout_marginEnd="5dp"
+                android:adjustViewBounds="true"
+                android:layout_marginBottom="10dp"
+                android:padding="20dp"/>
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:weightSum="3">
+
+            <ImageView
+                android:layout_width="0dp"
+                android:layout_height="115dp"
+                android:id="@+id/image7"
+                android:layout_weight="1"
+                android:background="@drawable/boxcolor"
+                android:layout_marginTop="10dp"
+                android:layout_marginEnd="5dp"
+                android:layout_marginBottom="10dp"
+                android:adjustViewBounds="true"
+                android:padding="20dp"/>
+
+            <ImageView
+                android:layout_width="0dp"
+                android:layout_height="115dp"
+                android:id="@+id/image8"
+                android:layout_weight="1"
+                android:background="@drawable/boxcolor"
+                android:layout_marginTop="10dp"
+                android:layout_marginEnd="5dp"
+                android:layout_marginBottom="10dp"
+                android:adjustViewBounds="true"
+                android:padding="20dp"/>
+
+            <ImageView
+                android:layout_width="0dp"
+                android:layout_height="115dp"
+                android:id="@+id/image9"
+                android:layout_weight="1"
+                android:background="@drawable/boxcolor"
+                android:layout_marginTop="10dp"
+                android:layout_marginEnd="5dp"
+                android:layout_marginBottom="10dp"
+                android:padding="20dp"
+                android:adjustViewBounds="true"/>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</RelativeLayout>
